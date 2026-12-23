@@ -12,8 +12,6 @@ Parity Technologies is committed to resolving security vulnerabilities in our so
 
 Do not report vulnerabilities by email (including security@parity.io), GitHub issues, pull requests, or GitHub security advisories. Reports sent through any of these are not triaged. We will ask you to resubmit them through the form.
 
-Include a description of the issue, its potential impact, and steps to reproduce.
-
 To follow up on a report you have already submitted, reply in the existing email thread we have with you about it.
 
 ### What to expect
