@@ -14,6 +14,8 @@ Do not report vulnerabilities by email (including security@parity.io), GitHub is
 
 Include a description of the issue, its potential impact, and steps to reproduce.
 
+To follow up on a report you have already submitted, reply in the existing email thread we have with you about it.
+
 ### What to expect
 
 - **Bug Bounty acknowledgement**, which we aim to send within two business days, confirming we have the report and who is handling it.
