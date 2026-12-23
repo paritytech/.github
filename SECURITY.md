@@ -8,15 +8,11 @@ Parity Technologies is committed to resolving security vulnerabilities in our so
 
 ## Reporting a vulnerability
 
-There are two routes. Use the one that fits.
+**Parity's Bug Bounty Program** is the only route for reporting vulnerabilities. Scope, eligibility, rewards and terms are published at [parity.io/bug-bounty](https://parity.io/bug-bounty). Submissions are only considered through the form linked there. This applies whether or not the repository is in bounty scope, and reward eligibility is decided under the programme's terms.
 
-**Parity's Bug Bounty Program** is for findings that may be eligible for a reward. Scope, eligibility, rewards and terms are published at [parity.io/bug-bounty](https://parity.io/bug-bounty). Submissions to the programme are only considered through the form linked there.
+Do not report vulnerabilities by email (including security@parity.io), GitHub issues, pull requests, or GitHub security advisories. Reports sent through any of these are not triaged. We will ask you to resubmit them through the form.
 
-**security@parity.io** is for everything else, including reports from downstream projects and from anyone who does not want to participate in the bounty programme. We accept reports here whether or not the repository is in bounty scope.
-
-If you are unsure which applies, use security@parity.io and we will route it.
-
-We encourage the use of encrypted communication. Include a description of the issue, its potential impact, and steps to reproduce.
+To follow up on a report you have already submitted, reply in the existing email thread we have with you about it.
 
 ### What to expect
 
@@ -27,15 +23,15 @@ We encourage the use of encrypted communication. Include a description of the is
 
 We will tell you if we decide not to act on a report, and why.
 
-Organisations that distribute or operate software built on Parity code can request access to a triaged reporting route with a shorter acknowledgement commitment. It is intended for reports that arrive with the failing component and version identified, working reproduction steps, and the mechanism established. Contact security@parity.io to request access.
+Organisations that distribute or operate software built on Parity code can request access to a triaged reporting route with a shorter acknowledgement commitment. It is intended for reports that arrive with the failing component and version identified, working reproduction steps, and the mechanism established. Contact security@parity.io to request access. Send only the access request there, not a vulnerability report.
 
 ## Scope
 
 This policy covers code in the `paritytech` GitHub organization.
 
-Parity authors and maintains open source software. We are not the operator of the networks, wallets, or services that others build and deploy with it. If you have found an issue in a deployed product or service rather than in this code, report it to whoever operates it. If you are not sure, tell us and we will help you find the right party.
+Parity authors and maintains open source software. We are not the operator of the networks, wallets, or services that others build and deploy with it. If you have found an issue in a deployed product or service rather than in this code, report it to whoever operates it. If you are not sure, submit it through the form and we will help you find the right party.
 
-The presence of this file does not mean a repository is in scope for the Bug Bounty Program. Check the programme scope.
+The presence of this file does not mean a repository is in scope for the Bug Bounty Program. Check the programme scope. Reports for repositories outside the programme scope still go through the form.
 
 ## Supported versions
 
